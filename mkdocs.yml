@@ -1,0 +1,26 @@
+site_name: FPL Data and Optimization Tool
+site_description: An FPL tool that *might* help you maximize your point return plus all the FPL data you never asked for.
+site_url: https://Candl3z.github.io/fpldot
+repo_url: https://github.com/Candl3z/fpldot
+repo_name: Candl3z/fpldot
+
+strict: true
+
+validation:
+  omitted_files: warn
+  absolute_links: warn
+  unrecognized_links: warn
+  anchors: warn
+
+theme:
+  name: material
+
+nav:
+  - Home: index.md
+
+plugins:
+  - search
+
+markdown_extensions:
+  - pymdownx.highlight
+  - pymdownx.superfences
