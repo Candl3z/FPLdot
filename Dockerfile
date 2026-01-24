@@ -73,3 +73,8 @@ RUN --mount=type=cache,uid=1000,gid=1000,target=/home/user/.cache/uv \
 # Expose the app.
 ENTRYPOINT ["/workspaces/fpl-data-and-optimization-tool/.venv/bin/poe"]
 CMD ["serve"]
+
+FROM postgres:15 AS db
+
+# Set password for the default 'postgres' user.
+ENV POSTGRES_PASSWORD=postgres

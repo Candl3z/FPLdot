@@ -13,5 +13,11 @@ services:
     profiles:
       - app
 
+  db:
+    build:
+      target: db
+    ports:
+      - "5432:5432"
+
 volumes:
   command-history-volume:
